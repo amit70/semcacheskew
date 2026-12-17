@@ -1,0 +1,23 @@
+model_list:
+  - model_name: faq-bot
+    litellm_params:
+      model: openai/faq-bot
+      api_base: http://localhost:8001/v1
+      api_key: os.environ/FAKE_PROVIDER_KEY
+  - model_name: embed-old
+    litellm_params:
+      model: openai/embed-old
+      api_base: http://localhost:8001/v1
+      api_key: os.environ/FAKE_PROVIDER_KEY
+  - model_name: embed-new
+    litellm_params:
+      model: openai/embed-new
+      api_base: http://localhost:8001/v1
+      api_key: os.environ/FAKE_PROVIDER_KEY
+litellm_settings:
+  cache: true
+  cache_params:
+    type: redis-semantic
+    redis_url: redis://localhost:6379
+    similarity_threshold: 0.9
+    redis_semantic_cache_embedding_model: embed-new

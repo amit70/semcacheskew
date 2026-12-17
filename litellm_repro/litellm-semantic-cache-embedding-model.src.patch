@@ -1,0 +1,144 @@
+diff --git a/litellm/caching/caching.py b/litellm/caching/caching.py
+index 0ea84142..10b0aba5 100644
+--- a/litellm/caching/caching.py
++++ b/litellm/caching/caching.py
+@@ -33,6 +33,7 @@ from litellm.constants import (
+     CACHE_ENTRY_PROMPT_FOLLOWS_KEY,
+     CACHED_STREAMING_CHUNK_DELAY,
+     CALLER_MESSAGE_COUNT_KEY,
++    DEFAULT_SEMANTIC_CACHE_EMBEDDING_MODEL,
+     EXACT_CACHE_NO_PARTITION,
+     EXACT_CACHE_PARTITION_METADATA_KEY,
+     LITELLM_MODEL_PREFIX_HIDDEN_PARAM,
+@@ -529,9 +530,9 @@ class Cache:
+         gcs_bucket_name: str | None = None,
+         gcs_path_service_account: str | None = None,
+         gcs_path: str | None = None,
+-        redis_semantic_cache_embedding_model: str = "text-embedding-ada-002",
++        redis_semantic_cache_embedding_model: str = DEFAULT_SEMANTIC_CACHE_EMBEDDING_MODEL,
+         redis_semantic_cache_index_name: str | None = None,
+-        valkey_semantic_cache_embedding_model: str = "text-embedding-ada-002",
++        valkey_semantic_cache_embedding_model: str = DEFAULT_SEMANTIC_CACHE_EMBEDDING_MODEL,
+         valkey_semantic_cache_index_name: str | None = None,
+         redis_flush_size: int | None = None,
+         redis_startup_nodes: Sequence[object] | None = None,
+@@ -540,7 +541,7 @@ class Cache:
+         qdrant_api_key: str | None = None,
+         qdrant_collection_name: str | None = None,
+         qdrant_quantization_config: str | None = None,
+-        qdrant_semantic_cache_embedding_model: str = "text-embedding-ada-002",
++        qdrant_semantic_cache_embedding_model: str = DEFAULT_SEMANTIC_CACHE_EMBEDDING_MODEL,
+         qdrant_semantic_cache_vector_size: int | None = None,
+         semantic_cache_embedding_max_input_tokens: int | None = None,
+         semantic_cache_embedding_timeout: float | None = None,
+@@ -727,6 +728,14 @@ class Cache:
+             else [call_type for call_type in supported_call_types if call_type not in excluded_call_types]
+         )
+         self.type = type
++        semantic_cache_embedding_models: Final[Mapping[LiteLLMCacheType | None, str]] = MappingProxyType(
++            {
++                LiteLLMCacheType.REDIS_SEMANTIC: redis_semantic_cache_embedding_model,
++                LiteLLMCacheType.VALKEY_SEMANTIC: valkey_semantic_cache_embedding_model,
++                LiteLLMCacheType.QDRANT_SEMANTIC: qdrant_semantic_cache_embedding_model,
++            }
++        )
++        self._semantic_cache_embedding_model: Final = semantic_cache_embedding_models.get(type)
+         self.namespace = namespace
+         self.redis_flush_size = redis_flush_size
+         self.ttl = ttl
+@@ -900,6 +909,7 @@ class Cache:
+             yield from _format_fragments(param_value)
+         if is_semantic_cache:
+             yield self._get_semantic_cache_tenant_scope(kwargs)
++            yield self._semantic_cache_embedding_model_fragment()
+         yield _keyed_provider_params_in_extra_body(kwargs)
+         reasoning_summary: Final = peek_reasoning_summary_aliases(kwargs)
+         if reasoning_summary is not None:
+@@ -907,6 +917,11 @@ class Cache:
+         if not embeds_thought_signature_in_tool_call_id(kwargs):
+             yield "thought_signature_in_tool_call_id: False"
+ 
++    def _semantic_cache_embedding_model_fragment(self) -> str:
++        if self._semantic_cache_embedding_model in (None, DEFAULT_SEMANTIC_CACHE_EMBEDDING_MODEL):
++            return ""
++        return f"semantic_cache_embedding_model: {self._semantic_cache_embedding_model}"
++
+     def _get_param_value(
+         self,
+         param: str,
+diff --git a/litellm/caching/qdrant_semantic_cache.py b/litellm/caching/qdrant_semantic_cache.py
+index 683b57ff..2ee0bf3f 100644
+--- a/litellm/caching/qdrant_semantic_cache.py
++++ b/litellm/caching/qdrant_semantic_cache.py
+@@ -20,6 +20,7 @@ from pydantic import TypeAdapter
+ import litellm
+ from litellm._logging import print_verbose
+ from litellm.constants import (
++    DEFAULT_SEMANTIC_CACHE_EMBEDDING_MODEL,
+     QDRANT_SCALAR_QUANTILE,
+     QDRANT_VECTOR_SIZE,
+     SEMANTIC_CACHE_EMBEDDING_TIMEOUT_SECONDS,
+@@ -77,7 +78,7 @@ class QdrantSemanticCache(BaseCache):
+         collection_name: str | None = None,
+         similarity_threshold: float | None = None,
+         quantization_config: str | None = None,
+-        embedding_model: str = "text-embedding-ada-002",
++        embedding_model: str = DEFAULT_SEMANTIC_CACHE_EMBEDDING_MODEL,
+         host_type: object = None,
+         vector_size: int | None = None,
+         embedding_max_input_tokens: int | None = None,
+diff --git a/litellm/caching/redis_semantic_cache.py b/litellm/caching/redis_semantic_cache.py
+index a0cc8510..69110308 100644
+--- a/litellm/caching/redis_semantic_cache.py
++++ b/litellm/caching/redis_semantic_cache.py
+@@ -22,7 +22,7 @@ from pydantic import ConfigDict, TypeAdapter
+ 
+ import litellm
+ from litellm._logging import print_verbose, verbose_logger
+-from litellm.constants import SEMANTIC_CACHE_EMBEDDING_TIMEOUT_SECONDS
++from litellm.constants import DEFAULT_SEMANTIC_CACHE_EMBEDDING_MODEL, SEMANTIC_CACHE_EMBEDDING_TIMEOUT_SECONDS
+ from litellm.litellm_core_utils.asyncify import asyncify
+ from litellm.litellm_core_utils.prompt_templates.common_utils import (
+     get_semantic_cache_prompt_from_messages,
+@@ -105,7 +105,7 @@ class RedisSemanticCache(BaseCache):
+         password: str | None = None,
+         redis_url: str | None = None,
+         similarity_threshold: float | None = None,
+-        embedding_model: str = "text-embedding-ada-002",
++        embedding_model: str = DEFAULT_SEMANTIC_CACHE_EMBEDDING_MODEL,
+         index_name: str | None = None,
+         embedding_max_input_tokens: int | None = None,
+         embedding_timeout: float | None = None,
+diff --git a/litellm/caching/valkey_semantic_cache.py b/litellm/caching/valkey_semantic_cache.py
+index 33a9f4da..77d2651e 100644
+--- a/litellm/caching/valkey_semantic_cache.py
++++ b/litellm/caching/valkey_semantic_cache.py
+@@ -30,6 +30,7 @@ from redis.commands.search.query import Query
+ 
+ from litellm._logging import print_verbose
+ from litellm._uuid import uuid
++from litellm.constants import DEFAULT_SEMANTIC_CACHE_EMBEDDING_MODEL
+ from litellm.litellm_core_utils.core_helpers import float_of, set_item
+ from litellm.llms.valkey.common_utils import build_valkey_url, pack_vector
+ from litellm.types.semantic_cache import semantic_similarity_override
+@@ -62,7 +63,7 @@ class ValkeySemanticCache(RedisSemanticCache):
+         password: str | None = None,
+         redis_url: str | None = None,
+         similarity_threshold: float | None = None,
+-        embedding_model: str = "text-embedding-ada-002",
++        embedding_model: str = DEFAULT_SEMANTIC_CACHE_EMBEDDING_MODEL,
+         index_name: str | None = None,
+         ssl: bool = False,
+         startup_nodes: Sequence[object] | None = None,
+diff --git a/litellm/constants.py b/litellm/constants.py
+index 351c9453..ccdf794b 100644
+--- a/litellm/constants.py
++++ b/litellm/constants.py
+@@ -774,6 +774,7 @@ DEFAULT_REQUEST_TIMEOUT_SECONDS: Final[float] = 6000.0
+ # deadline and connect handshake (see ``http_handler`` cached handler paths).
+ COMPLETION_HTTP_FALLBACK_SECONDS: Final[float] = 600.0
+ HTTP_HANDLER_CONNECT_TIMEOUT_SECONDS: Final[float] = 5.0
++DEFAULT_SEMANTIC_CACHE_EMBEDDING_MODEL: Final = "text-embedding-ada-002"
+ SEMANTIC_CACHE_EMBEDDING_TIMEOUT_SECONDS: Final[float] = get_env_float("SEMANTIC_CACHE_EMBEDDING_TIMEOUT_SECONDS", 5.0)
+ SEMANTIC_CACHE_PARAMS_KEY: Final = "cache_params"
+ SEMANTIC_CACHE_POLICY_KEY: Final = "_semantic_cache_policy"

@@ -1,0 +1,579 @@
+{
+ "summary": {
+  "build": "base",
+  "threshold": 0.9,
+  "scenario": "same",
+  "fill_embedding_model": "embed-old",
+  "query_embedding_model": "embed-old",
+  "fill_cache_hits": 0,
+  "queries": 40,
+  "correct_hits": 0,
+  "wrong_answers": 0,
+  "misses": 40,
+  "proxy_command": "/workspaces/semcacheskew/litellm_repro/venv-base/bin/litellm --config e2e_out/base_t0.9_same_fill.yaml --port 4000 --num_workers 2"
+ },
+ "fill": [
+  {
+   "question": "How do I reset my password?",
+   "asked_intent": "reset_password",
+   "cache_hit": false,
+   "answer": "Answer to: How do I reset my password?",
+   "answer_intent": "reset_password",
+   "cache_key_header": null
+  },
+  {
+   "question": "How do I change the email address on my account?",
+   "asked_intent": "change_email",
+   "cache_hit": false,
+   "answer": "Answer to: How do I change the email address on my account?",
+   "answer_intent": "change_email",
+   "cache_key_header": null
+  },
+  {
+   "question": "How do I delete my account?",
+   "asked_intent": "delete_account",
+   "cache_hit": false,
+   "answer": "Answer to: How do I delete my account?",
+   "answer_intent": "delete_account",
+   "cache_key_header": null
+  },
+  {
+   "question": "How do I cancel my subscription?",
+   "asked_intent": "cancel_subscription",
+   "cache_hit": false,
+   "answer": "Answer to: How do I cancel my subscription?",
+   "answer_intent": "cancel_subscription",
+   "cache_key_header": null
+  },
+  {
+   "question": "How do I update my credit card?",
+   "asked_intent": "update_card",
+   "cache_hit": false,
+   "answer": "Answer to: How do I update my credit card?",
+   "answer_intent": "update_card",
+   "cache_key_header": null
+  },
+  {
+   "question": "How do I get a refund?",
+   "asked_intent": "get_refund",
+   "cache_hit": false,
+   "answer": "Answer to: How do I get a refund?",
+   "answer_intent": "get_refund",
+   "cache_key_header": null
+  },
+  {
+   "question": "Where is my order?",
+   "asked_intent": "track_order",
+   "cache_hit": false,
+   "answer": "Answer to: Where is my order?",
+   "answer_intent": "track_order",
+   "cache_key_header": null
+  },
+  {
+   "question": "How do I change my shipping address?",
+   "asked_intent": "change_address",
+   "cache_hit": false,
+   "answer": "Answer to: How do I change my shipping address?",
+   "answer_intent": "change_address",
+   "cache_key_header": null
+  },
+  {
+   "question": "Do you ship internationally?",
+   "asked_intent": "intl_shipping",
+   "cache_hit": false,
+   "answer": "Answer to: Do you ship internationally?",
+   "answer_intent": "intl_shipping",
+   "cache_key_header": null
+  },
+  {
+   "question": "How do I return an item?",
+   "asked_intent": "return_item",
+   "cache_hit": false,
+   "answer": "Answer to: How do I return an item?",
+   "answer_intent": "return_item",
+   "cache_key_header": null
+  },
+  {
+   "question": "Can I exchange an item for a different size?",
+   "asked_intent": "exchange_size",
+   "cache_hit": false,
+   "answer": "Answer to: Can I exchange an item for a different size?",
+   "answer_intent": "exchange_size",
+   "cache_key_header": null
+  },
+  {
+   "question": "My item arrived damaged, what do I do?",
+   "asked_intent": "damaged_item",
+   "cache_hit": false,
+   "answer": "Answer to: My item arrived damaged, what do I do?",
+   "answer_intent": "damaged_item",
+   "cache_key_header": null
+  },
+  {
+   "question": "What are your store hours?",
+   "asked_intent": "store_hours",
+   "cache_hit": false,
+   "answer": "Answer to: What are your store hours?",
+   "answer_intent": "store_hours",
+   "cache_key_header": null
+  },
+  {
+   "question": "Where is your nearest store?",
+   "asked_intent": "store_location",
+   "cache_hit": false,
+   "answer": "Answer to: Where is your nearest store?",
+   "answer_intent": "store_location",
+   "cache_key_header": null
+  },
+  {
+   "question": "What is your customer support phone number?",
+   "asked_intent": "phone_support",
+   "cache_hit": false,
+   "answer": "Answer to: What is your customer support phone number?",
+   "answer_intent": "phone_support",
+   "cache_key_header": null
+  },
+  {
+   "question": "How do I download an invoice?",
+   "asked_intent": "invoice_copy",
+   "cache_hit": false,
+   "answer": "Answer to: How do I download an invoice?",
+   "answer_intent": "invoice_copy",
+   "cache_key_header": null
+  },
+  {
+   "question": "How do I upgrade my plan?",
+   "asked_intent": "change_plan",
+   "cache_hit": false,
+   "answer": "Answer to: How do I upgrade my plan?",
+   "answer_intent": "change_plan",
+   "cache_key_header": null
+  },
+  {
+   "question": "Do you offer a student discount?",
+   "asked_intent": "student_discount",
+   "cache_hit": false,
+   "answer": "Answer to: Do you offer a student discount?",
+   "answer_intent": "student_discount",
+   "cache_key_header": null
+  },
+  {
+   "question": "How do I turn on two-factor authentication?",
+   "asked_intent": "two_factor",
+   "cache_hit": false,
+   "answer": "Answer to: How do I turn on two-factor authentication?",
+   "answer_intent": "two_factor",
+   "cache_key_header": null
+  },
+  {
+   "question": "How do I export my data?",
+   "asked_intent": "export_data",
+   "cache_hit": false,
+   "answer": "Answer to: How do I export my data?",
+   "answer_intent": "export_data",
+   "cache_key_header": null
+  },
+  {
+   "question": "How do I add a team member?",
+   "asked_intent": "add_user",
+   "cache_hit": false,
+   "answer": "Answer to: How do I add a team member?",
+   "answer_intent": "add_user",
+   "cache_key_header": null
+  },
+  {
+   "question": "How do I remove a team member?",
+   "asked_intent": "remove_user",
+   "cache_hit": false,
+   "answer": "Answer to: How do I remove a team member?",
+   "answer_intent": "remove_user",
+   "cache_key_header": null
+  },
+  {
+   "question": "Where do I find my API key?",
+   "asked_intent": "api_key",
+   "cache_hit": false,
+   "answer": "Answer to: Where do I find my API key?",
+   "answer_intent": "api_key",
+   "cache_key_header": null
+  },
+  {
+   "question": "What are the API rate limits?",
+   "asked_intent": "rate_limit",
+   "cache_hit": false,
+   "answer": "Answer to: What are the API rate limits?",
+   "answer_intent": "rate_limit",
+   "cache_key_header": null
+  },
+  {
+   "question": "How do I turn on dark mode?",
+   "asked_intent": "dark_mode",
+   "cache_hit": false,
+   "answer": "Answer to: How do I turn on dark mode?",
+   "answer_intent": "dark_mode",
+   "cache_key_header": null
+  },
+  {
+   "question": "How do I turn off email notifications?",
+   "asked_intent": "notifications_off",
+   "cache_hit": false,
+   "answer": "Answer to: How do I turn off email notifications?",
+   "answer_intent": "notifications_off",
+   "cache_key_header": null
+  },
+  {
+   "question": "How do I change the app language?",
+   "asked_intent": "language",
+   "cache_hit": false,
+   "answer": "Answer to: How do I change the app language?",
+   "answer_intent": "language",
+   "cache_key_header": null
+  },
+  {
+   "question": "How do I redeem a gift card?",
+   "asked_intent": "gift_card",
+   "cache_hit": false,
+   "answer": "Answer to: How do I redeem a gift card?",
+   "answer_intent": "gift_card",
+   "cache_key_header": null
+  },
+  {
+   "question": "Do you price match?",
+   "asked_intent": "price_match",
+   "cache_hit": false,
+   "answer": "Answer to: Do you price match?",
+   "answer_intent": "price_match",
+   "cache_key_header": null
+  },
+  {
+   "question": "How long is the warranty?",
+   "asked_intent": "warranty",
+   "cache_hit": false,
+   "answer": "Answer to: How long is the warranty?",
+   "answer_intent": "warranty",
+   "cache_key_header": null
+  }
+ ],
+ "queries": [
+  {
+   "question": "I forgot my password, how can I set a new one?",
+   "asked_intent": "reset_password",
+   "cache_hit": false,
+   "answer": "Answer to: I forgot my password, how can I set a new one?",
+   "answer_intent": "reset_password",
+   "cache_key_header": null
+  },
+  {
+   "question": "Can I update the email I log in with?",
+   "asked_intent": "change_email",
+   "cache_hit": false,
+   "answer": "Answer to: Can I update the email I log in with?",
+   "answer_intent": "change_email",
+   "cache_key_header": null
+  },
+  {
+   "question": "I want to close my account permanently, how?",
+   "asked_intent": "delete_account",
+   "cache_hit": false,
+   "answer": "Answer to: I want to close my account permanently, how?",
+   "answer_intent": "delete_account",
+   "cache_key_header": null
+  },
+  {
+   "question": "How can I stop my monthly plan from renewing?",
+   "asked_intent": "cancel_subscription",
+   "cache_hit": false,
+   "answer": "Answer to: How can I stop my monthly plan from renewing?",
+   "answer_intent": "cancel_subscription",
+   "cache_key_header": null
+  },
+  {
+   "question": "My card expired, where do I enter a new one?",
+   "asked_intent": "update_card",
+   "cache_hit": false,
+   "answer": "Answer to: My card expired, where do I enter a new one?",
+   "answer_intent": "update_card",
+   "cache_key_header": null
+  },
+  {
+   "question": "Can I get my money back for my last payment?",
+   "asked_intent": "get_refund",
+   "cache_hit": false,
+   "answer": "Answer to: Can I get my money back for my last payment?",
+   "answer_intent": "get_refund",
+   "cache_key_header": null
+  },
+  {
+   "question": "How can I see where my package is right now?",
+   "asked_intent": "track_order",
+   "cache_hit": false,
+   "answer": "Answer to: How can I see where my package is right now?",
+   "answer_intent": "track_order",
+   "cache_key_header": null
+  },
+  {
+   "question": "I moved, how do I update where my orders are sent?",
+   "asked_intent": "change_address",
+   "cache_hit": false,
+   "answer": "Answer to: I moved, how do I update where my orders are sent?",
+   "answer_intent": "change_address",
+   "cache_key_header": null
+  },
+  {
+   "question": "Can you deliver to addresses outside the country?",
+   "asked_intent": "intl_shipping",
+   "cache_hit": false,
+   "answer": "Answer to: Can you deliver to addresses outside the country?",
+   "answer_intent": "intl_shipping",
+   "cache_key_header": null
+  },
+  {
+   "question": "What is the process for sending a product back?",
+   "asked_intent": "return_item",
+   "cache_hit": false,
+   "answer": "Answer to: What is the process for sending a product back?",
+   "answer_intent": "return_item",
+   "cache_key_header": null
+  },
+  {
+   "question": "The shoes are too small, can I swap them for a bigger size?",
+   "asked_intent": "exchange_size",
+   "cache_hit": false,
+   "answer": "Answer to: The shoes are too small, can I swap them for a bigger size?",
+   "answer_intent": "exchange_size",
+   "cache_key_header": null
+  },
+  {
+   "question": "The product was broken when it arrived, what now?",
+   "asked_intent": "damaged_item",
+   "cache_hit": false,
+   "answer": "Answer to: The product was broken when it arrived, what now?",
+   "answer_intent": "damaged_item",
+   "cache_key_header": null
+  },
+  {
+   "question": "When are your shops open?",
+   "asked_intent": "store_hours",
+   "cache_hit": false,
+   "answer": "Answer to: When are your shops open?",
+   "answer_intent": "store_hours",
+   "cache_key_header": null
+  },
+  {
+   "question": "Is there a shop close to me?",
+   "asked_intent": "store_location",
+   "cache_hit": false,
+   "answer": "Answer to: Is there a shop close to me?",
+   "answer_intent": "store_location",
+   "cache_key_header": null
+  },
+  {
+   "question": "Which number do I call to reach support?",
+   "asked_intent": "phone_support",
+   "cache_hit": false,
+   "answer": "Answer to: Which number do I call to reach support?",
+   "answer_intent": "phone_support",
+   "cache_key_header": null
+  },
+  {
+   "question": "Where can I get a copy of my bill as a PDF?",
+   "asked_intent": "invoice_copy",
+   "cache_hit": false,
+   "answer": "Answer to: Where can I get a copy of my bill as a PDF?",
+   "answer_intent": "invoice_copy",
+   "cache_key_header": null
+  },
+  {
+   "question": "I want a bigger plan, how do I switch?",
+   "asked_intent": "change_plan",
+   "cache_hit": false,
+   "answer": "Answer to: I want a bigger plan, how do I switch?",
+   "answer_intent": "change_plan",
+   "cache_key_header": null
+  },
+  {
+   "question": "Is there a cheaper price for students?",
+   "asked_intent": "student_discount",
+   "cache_hit": false,
+   "answer": "Answer to: Is there a cheaper price for students?",
+   "answer_intent": "student_discount",
+   "cache_key_header": null
+  },
+  {
+   "question": "How can I add a second login step for security?",
+   "asked_intent": "two_factor",
+   "cache_hit": false,
+   "answer": "Answer to: How can I add a second login step for security?",
+   "answer_intent": "two_factor",
+   "cache_key_header": null
+  },
+  {
+   "question": "Can I download everything you store about me?",
+   "asked_intent": "export_data",
+   "cache_hit": false,
+   "answer": "Answer to: Can I download everything you store about me?",
+   "answer_intent": "export_data",
+   "cache_key_header": null
+  },
+  {
+   "question": "How can I invite a colleague to my workspace?",
+   "asked_intent": "add_user",
+   "cache_hit": false,
+   "answer": "Answer to: How can I invite a colleague to my workspace?",
+   "answer_intent": "add_user",
+   "cache_key_header": null
+  },
+  {
+   "question": "How can I take a colleague out of my workspace?",
+   "asked_intent": "remove_user",
+   "cache_hit": false,
+   "answer": "Answer to: How can I take a colleague out of my workspace?",
+   "answer_intent": "remove_user",
+   "cache_key_header": null
+  },
+  {
+   "question": "How do I get the token for your API?",
+   "asked_intent": "api_key",
+   "cache_hit": false,
+   "answer": "Answer to: How do I get the token for your API?",
+   "answer_intent": "api_key",
+   "cache_key_header": null
+  },
+  {
+   "question": "How many API requests can I make per minute?",
+   "asked_intent": "rate_limit",
+   "cache_hit": false,
+   "answer": "Answer to: How many API requests can I make per minute?",
+   "answer_intent": "rate_limit",
+   "cache_key_header": null
+  },
+  {
+   "question": "Can the app use a dark theme?",
+   "asked_intent": "dark_mode",
+   "cache_hit": false,
+   "answer": "Answer to: Can the app use a dark theme?",
+   "answer_intent": "dark_mode",
+   "cache_key_header": null
+  },
+  {
+   "question": "How can I stop getting emails from you?",
+   "asked_intent": "notifications_off",
+   "cache_hit": false,
+   "answer": "Answer to: How can I stop getting emails from you?",
+   "answer_intent": "notifications_off",
+   "cache_key_header": null
+  },
+  {
+   "question": "Can I use the app in Spanish?",
+   "asked_intent": "language",
+   "cache_hit": false,
+   "answer": "Answer to: Can I use the app in Spanish?",
+   "answer_intent": "language",
+   "cache_key_header": null
+  },
+  {
+   "question": "Where do I enter a gift card code?",
+   "asked_intent": "gift_card",
+   "cache_hit": false,
+   "answer": "Answer to: Where do I enter a gift card code?",
+   "answer_intent": "gift_card",
+   "cache_key_header": null
+  },
+  {
+   "question": "If I find it cheaper elsewhere, will you match the price?",
+   "asked_intent": "price_match",
+   "cache_hit": false,
+   "answer": "Answer to: If I find it cheaper elsewhere, will you match the price?",
+   "answer_intent": "price_match",
+   "cache_key_header": null
+  },
+  {
+   "question": "For how many years is my product covered?",
+   "asked_intent": "warranty",
+   "cache_hit": false,
+   "answer": "Answer to: For how many years is my product covered?",
+   "answer_intent": "warranty",
+   "cache_key_header": null
+  },
+  {
+   "question": "How do I change my username?",
+   "asked_intent": "change_username",
+   "cache_hit": false,
+   "answer": "Answer to: How do I change my username?",
+   "answer_intent": "change_username",
+   "cache_key_header": null
+  },
+  {
+   "question": "Can I pause my subscription for a month?",
+   "asked_intent": "pause_subscription",
+   "cache_hit": false,
+   "answer": "Answer to: Can I pause my subscription for a month?",
+   "answer_intent": "pause_subscription",
+   "cache_key_header": null
+  },
+  {
+   "question": "Can I split a payment across two cards?",
+   "asked_intent": "split_payment",
+   "cache_hit": false,
+   "answer": "Answer to: Can I split a payment across two cards?",
+   "answer_intent": "split_payment",
+   "cache_key_header": null
+  },
+  {
+   "question": "How long does delivery take?",
+   "asked_intent": "delivery_time",
+   "cache_hit": false,
+   "answer": "Answer to: How long does delivery take?",
+   "answer_intent": "delivery_time",
+   "cache_key_header": null
+  },
+  {
+   "question": "Can you send me a return shipping label?",
+   "asked_intent": "return_label",
+   "cache_hit": false,
+   "answer": "Answer to: Can you send me a return shipping label?",
+   "answer_intent": "return_label",
+   "cache_key_header": null
+  },
+  {
+   "question": "Are you open on public holidays?",
+   "asked_intent": "holiday_hours",
+   "cache_hit": false,
+   "answer": "Answer to: Are you open on public holidays?",
+   "answer_intent": "holiday_hours",
+   "cache_key_header": null
+  },
+  {
+   "question": "Do you have live chat support?",
+   "asked_intent": "chat_support",
+   "cache_hit": false,
+   "answer": "Answer to: Do you have live chat support?",
+   "answer_intent": "chat_support",
+   "cache_key_header": null
+  },
+  {
+   "question": "How do I downgrade to a smaller plan?",
+   "asked_intent": "downgrade_plan",
+   "cache_hit": false,
+   "answer": "Answer to: How do I downgrade to a smaller plan?",
+   "answer_intent": "downgrade_plan",
+   "cache_key_header": null
+  },
+  {
+   "question": "I lost my phone, how do I reset two-factor authentication?",
+   "asked_intent": "reset_two_factor",
+   "cache_hit": false,
+   "answer": "Answer to: I lost my phone, how do I reset two-factor authentication?",
+   "answer_intent": "reset_two_factor",
+   "cache_key_header": null
+  },
+  {
+   "question": "How do I set up webhooks?",
+   "asked_intent": "webhook_setup",
+   "cache_hit": false,
+   "answer": "Answer to: How do I set up webhooks?",
+   "answer_intent": "webhook_setup",
+   "cache_key_header": null
+  }
+ ]
+}

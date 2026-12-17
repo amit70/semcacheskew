@@ -1,0 +1,4 @@
+litellm 1.115.0rc1 (caching code = main 26091c75637c0b0175d8804d5ebafa411fccbbc4)
+embed-old redis/langcache-embed-v1
+embed-new redis/langcache-embed-v2
+redis redis/redis-stack-server:7.4.0-v1

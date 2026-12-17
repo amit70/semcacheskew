@@ -1,0 +1,191 @@
+[
+ {
+  "old": "redis/langcache-embed-v1",
+  "new": "redis/langcache-embed-v2",
+  "dims": [
+   768,
+   768
+  ],
+  "control_same_model": [
+   {
+    "threshold": 0.8,
+    "correct_hits": 6,
+    "wrong_answers": 0,
+    "misses": 34
+   },
+   {
+    "threshold": 0.85,
+    "correct_hits": 2,
+    "wrong_answers": 0,
+    "misses": 38
+   },
+   {
+    "threshold": 0.9,
+    "correct_hits": 0,
+    "wrong_answers": 0,
+    "misses": 40
+   },
+   {
+    "threshold": 0.95,
+    "correct_hits": 0,
+    "wrong_answers": 0,
+    "misses": 40
+   }
+  ],
+  "control_same_model_top_similarity_median": 0.712,
+  "after_switch": [
+   {
+    "threshold": 0.8,
+    "correct_hits": 5,
+    "wrong_answers": 0,
+    "misses": 35
+   },
+   {
+    "threshold": 0.85,
+    "correct_hits": 1,
+    "wrong_answers": 0,
+    "misses": 39
+   },
+   {
+    "threshold": 0.9,
+    "correct_hits": 0,
+    "wrong_answers": 0,
+    "misses": 40
+   },
+   {
+    "threshold": 0.95,
+    "correct_hits": 0,
+    "wrong_answers": 0,
+    "misses": 40
+   }
+  ],
+  "after_switch_top_similarity_median": 0.659,
+  "same_text_cross_model_cosine_mean": 0.973
+ },
+ {
+  "old": "BAAI/bge-small-en",
+  "new": "BAAI/bge-small-en-v1.5",
+  "dims": [
+   384,
+   384
+  ],
+  "control_same_model": [
+   {
+    "threshold": 0.8,
+    "correct_hits": 30,
+    "wrong_answers": 10,
+    "misses": 0
+   },
+   {
+    "threshold": 0.85,
+    "correct_hits": 30,
+    "wrong_answers": 8,
+    "misses": 2
+   },
+   {
+    "threshold": 0.9,
+    "correct_hits": 25,
+    "wrong_answers": 5,
+    "misses": 10
+   },
+   {
+    "threshold": 0.95,
+    "correct_hits": 3,
+    "wrong_answers": 0,
+    "misses": 37
+   }
+  ],
+  "control_same_model_top_similarity_median": 0.915,
+  "after_switch": [
+   {
+    "threshold": 0.8,
+    "correct_hits": 15,
+    "wrong_answers": 2,
+    "misses": 23
+   },
+   {
+    "threshold": 0.85,
+    "correct_hits": 2,
+    "wrong_answers": 0,
+    "misses": 38
+   },
+   {
+    "threshold": 0.9,
+    "correct_hits": 0,
+    "wrong_answers": 0,
+    "misses": 40
+   },
+   {
+    "threshold": 0.95,
+    "correct_hits": 0,
+    "wrong_answers": 0,
+    "misses": 40
+   }
+  ],
+  "after_switch_top_similarity_median": 0.792,
+  "same_text_cross_model_cosine_mean": 0.924
+ },
+ {
+  "old": "sentence-transformers/all-MiniLM-L6-v2",
+  "new": "sentence-transformers/all-MiniLM-L12-v2",
+  "dims": [
+   384,
+   384
+  ],
+  "control_same_model": [
+   {
+    "threshold": 0.8,
+    "correct_hits": 1,
+    "wrong_answers": 0,
+    "misses": 39
+   },
+   {
+    "threshold": 0.85,
+    "correct_hits": 1,
+    "wrong_answers": 0,
+    "misses": 39
+   },
+   {
+    "threshold": 0.9,
+    "correct_hits": 0,
+    "wrong_answers": 0,
+    "misses": 40
+   },
+   {
+    "threshold": 0.95,
+    "correct_hits": 0,
+    "wrong_answers": 0,
+    "misses": 40
+   }
+  ],
+  "control_same_model_top_similarity_median": 0.596,
+  "after_switch": [
+   {
+    "threshold": 0.8,
+    "correct_hits": 0,
+    "wrong_answers": 0,
+    "misses": 40
+   },
+   {
+    "threshold": 0.85,
+    "correct_hits": 0,
+    "wrong_answers": 0,
+    "misses": 40
+   },
+   {
+    "threshold": 0.9,
+    "correct_hits": 0,
+    "wrong_answers": 0,
+    "misses": 40
+   },
+   {
+    "threshold": 0.95,
+    "correct_hits": 0,
+    "wrong_answers": 0,
+    "misses": 40
+   }
+  ],
+  "after_switch_top_similarity_median": 0.408,
+  "same_text_cross_model_cosine_mean": 0.59
+ }
+]

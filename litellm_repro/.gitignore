@@ -1,0 +1,8 @@
+.venv-tools/
+venv-base/
+venv-fix/
+litellm-base/
+litellm-fix/
+__pycache__/
+fake_provider.log
+litellm_repro_out.tgz

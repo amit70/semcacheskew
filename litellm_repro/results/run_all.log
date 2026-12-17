@@ -1,0 +1,94 @@
+== 1. Redis Stack (redis/redis-stack-server:7.4.0-v1)
+== 2. Tools (sentence-transformers, FastAPI)
+== 3. LiteLLM 1.115.0rc1 (prebuilt) and the same with the fix
+patching file litellm/caching/caching.py
+patching file litellm/caching/qdrant_semantic_cache.py
+patching file litellm/caching/redis_semantic_cache.py
+patching file litellm/caching/valkey_semantic_cache.py
+patching file litellm/constants.py
+Hunk #1 succeeded at 765 (offset -9 lines).
+base caching.py vs main 26091c75637c0b0175d8804d5ebafa411fccbbc4:
+  same: caching.py
+  same: redis_semantic_cache.py
+  same: valkey_semantic_cache.py
+  same: qdrant_semantic_cache.py
+fix applied in venv-fix only
+base: redisvl 0.26.0
+fix: redisvl 0.26.0
+/dev/loop4       32G   26G  4.7G  85% /workspaces
+== 4. Embedding check: how close are old and new vectors?
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/134 [00:00<?, ?it/s]Loading weights:  67%|██████▋   | 90/134 [00:00<00:00, 755.13it/s]Loading weights: 100%|██████████| 134/134 [00:00<00:00, 865.78it/s]
+Loading weights:   0%|          | 0/134 [00:00<?, ?it/s]Loading weights: 100%|██████████| 134/134 [00:00<00:00, 2694.03it/s]
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 5321.06it/s]
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 6795.35it/s]
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 5547.81it/s]
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 5948.99it/s]
+    "misses": 40
+   }
+  ],
+  "after_switch_top_similarity_median": 0.408,
+  "same_text_cross_model_cosine_mean": 0.59
+ }
+]
+
+redis/langcache-embed-v1 -> redis/langcache-embed-v2  dims (768, 768)
+  same text, old vs new model: mean cosine 0.973
+  control_same_model   t=0.80  correct  6/40  wrong answers  0  misses 34
+  control_same_model   t=0.85  correct  2/40  wrong answers  0  misses 38
+  control_same_model   t=0.90  correct  0/40  wrong answers  0  misses 40
+  control_same_model   t=0.95  correct  0/40  wrong answers  0  misses 40
+  after_switch         t=0.80  correct  5/40  wrong answers  0  misses 35
+  after_switch         t=0.85  correct  1/40  wrong answers  0  misses 39
+  after_switch         t=0.90  correct  0/40  wrong answers  0  misses 40
+  after_switch         t=0.95  correct  0/40  wrong answers  0  misses 40
+
+BAAI/bge-small-en -> BAAI/bge-small-en-v1.5  dims (384, 384)
+  same text, old vs new model: mean cosine 0.924
+  control_same_model   t=0.80  correct 30/40  wrong answers 10  misses  0
+  control_same_model   t=0.85  correct 30/40  wrong answers  8  misses  2
+  control_same_model   t=0.90  correct 25/40  wrong answers  5  misses 10
+  control_same_model   t=0.95  correct  3/40  wrong answers  0  misses 37
+  after_switch         t=0.80  correct 15/40  wrong answers  2  misses 23
+  after_switch         t=0.85  correct  2/40  wrong answers  0  misses 38
+  after_switch         t=0.90  correct  0/40  wrong answers  0  misses 40
+  after_switch         t=0.95  correct  0/40  wrong answers  0  misses 40
+
+sentence-transformers/all-MiniLM-L6-v2 -> sentence-transformers/all-MiniLM-L12-v2  dims (384, 384)
+  same text, old vs new model: mean cosine 0.59
+  control_same_model   t=0.80  correct  1/40  wrong answers  0  misses 39
+  control_same_model   t=0.85  correct  1/40  wrong answers  0  misses 39
+  control_same_model   t=0.90  correct  0/40  wrong answers  0  misses 40
+  control_same_model   t=0.95  correct  0/40  wrong answers  0  misses 40
+  after_switch         t=0.80  correct  0/40  wrong answers  0  misses 40
+  after_switch         t=0.85  correct  0/40  wrong answers  0  misses 40
+  after_switch         t=0.90  correct  0/40  wrong answers  0  misses 40
+  after_switch         t=0.95  correct  0/40  wrong answers  0  misses 40
+== 5. Proxy run: fill with redis/langcache-embed-v1, query with redis/langcache-embed-v2
+base  t=0.8 same   correct  6  wrong answers  0  misses 34
+
+base  t=0.8 switch correct  5  wrong answers  0  misses 35
+
+base  t=0.9 same   correct  0  wrong answers  0  misses 40
+
+base  t=0.9 switch correct  0  wrong answers  0  misses 40
+
+fix   t=0.8 same   correct  6  wrong answers  0  misses 34
+
+fix   t=0.8 switch correct  0  wrong answers  0  misses 40
+
+fix   t=0.9 same   correct  0  wrong answers  0  misses 40
+
+fix   t=0.9 switch correct  0  wrong answers  0  misses 40
+
+| Build | Threshold | Scenario | Correct hits | Wrong answers | Misses |
+| --- | --- | --- | --- | --- | --- |
+| base | 0.8 | same | 6 | 0 | 34 |
+| base | 0.8 | switch | 5 | 0 | 35 |
+| base | 0.9 | same | 0 | 0 | 40 |
+| base | 0.9 | switch | 0 | 0 | 40 |
+| fix | 0.8 | same | 6 | 0 | 34 |
+| fix | 0.8 | switch | 0 | 0 | 40 |
+| fix | 0.9 | same | 0 | 0 | 40 |
+| fix | 0.9 | switch | 0 | 0 | 40 |
+== 6. Pack results

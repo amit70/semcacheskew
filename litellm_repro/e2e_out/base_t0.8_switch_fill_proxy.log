@@ -1,0 +1,794 @@
+06:10:47 - LiteLLM Proxy:ERROR: ui_static.py:622 - Selected UI path /workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/litellm/proxy/_experimental/out is invalid or incomplete.
+06:10:47 - LiteLLM Proxy:ERROR: ui_static.py:673 - Unable to prepare the Admin UI static export
+Traceback (most recent call last):
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/litellm/proxy/ui_static.py", line 666, in _mount_ui_at_path
+    app.mount(mount, _UIFiles(directory, html=html, flat_routes=html and flat_routes), name=name)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/litellm/proxy/ui_static.py", line 130, in __init__
+    super().__init__(directory=directory, html=html)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/starlette/staticfiles.py", line 57, in __init__
+    raise RuntimeError(f"Directory '{directory}' does not exist")
+RuntimeError: Directory '/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/litellm/proxy/_experimental/out/_next' does not exist
+INFO:     Uvicorn running on http://0.0.0.0:4000 (Press CTRL+C to quit)
+INFO:     Started parent process [35128]
+06:11:03 - LiteLLM Proxy:ERROR: ui_static.py:622 - Selected UI path /workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/litellm/proxy/_experimental/out is invalid or incomplete.
+06:11:03 - LiteLLM Proxy:ERROR: ui_static.py:673 - Unable to prepare the Admin UI static export
+Traceback (most recent call last):
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/litellm/proxy/ui_static.py", line 666, in _mount_ui_at_path
+    app.mount(mount, _UIFiles(directory, html=html, flat_routes=html and flat_routes), name=name)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/litellm/proxy/ui_static.py", line 130, in __init__
+    super().__init__(directory=directory, html=html)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/starlette/staticfiles.py", line 57, in __init__
+    raise RuntimeError(f"Directory '{directory}' does not exist")
+RuntimeError: Directory '/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/litellm/proxy/_experimental/out/_next' does not exist
+06:11:03 - LiteLLM Proxy:ERROR: ui_static.py:622 - Selected UI path /workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/litellm/proxy/_experimental/out is invalid or incomplete.
+06:11:03 - LiteLLM Proxy:ERROR: ui_static.py:673 - Unable to prepare the Admin UI static export
+Traceback (most recent call last):
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/litellm/proxy/ui_static.py", line 666, in _mount_ui_at_path
+    app.mount(mount, _UIFiles(directory, html=html, flat_routes=html and flat_routes), name=name)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/litellm/proxy/ui_static.py", line 130, in __init__
+    super().__init__(directory=directory, html=html)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/starlette/staticfiles.py", line 57, in __init__
+    raise RuntimeError(f"Directory '{directory}' does not exist")
+RuntimeError: Directory '/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/litellm/proxy/_experimental/out/_next' does not exist
+INFO:     Started server process [35221]
+INFO:     Waiting for application startup.
+
+   ██╗     ██╗████████╗███████╗██╗     ██╗     ███╗   ███╗
+   ██║     ██║╚══██╔══╝██╔════╝██║     ██║     ████╗ ████║
+   ██║     ██║   ██║   █████╗  ██║     ██║     ██╔████╔██║
+   ██║     ██║   ██║   ██╔══╝  ██║     ██║     ██║╚██╔╝██║
+   ███████╗██║   ██║   ███████╗███████╗███████╗██║ ╚═╝ ██║
+   ╚══════╝╚═╝   ╚═╝   ╚══════╝╚══════╝╚══════╝╚═╝     ╚═╝
+
+
+#------------------------------------------------------------#
+#                                                            #
+#       'This feature doesn't meet my needs because...'       #
+#        https://github.com/BerriAI/litellm/issues/new        #
+#                                                            #
+#------------------------------------------------------------#
+
+ Thank you for using LiteLLM! - Krrish & Ishaan
+
+
+
+Give Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new
+
+
+INFO:     Started server process [35220]
+INFO:     Waiting for application startup.
+
+Setting Cache on Proxy
+06:11:03 - LiteLLM Proxy:WARNING: login_throttle.py:115 - Running 2 workers but Redis is not configured. Failed Admin UI sign-in attempts are counted per worker, so the effective limits are 2 times the configured values. Configure Redis to share one count across workers.
+06:11:03 - LiteLLM Proxy:WARNING: login_throttle.py:126 - trusted_proxy_ranges is not set or not a valid list of ranges, so failed Admin UI sign-in attempts are limited per source address and username only. Set it to the address ranges of the proxies in front of LiteLLM, or to an empty list when clients connect directly, to also limit each source address across usernames.
+LiteLLM: Proxy initialized with Config, Set models:
+    faq-bot
+    embed-old
+    embed-new
+
+   ██╗     ██╗████████╗███████╗██╗     ██╗     ███╗   ███╗
+   ██║     ██║╚══██╔══╝██╔════╝██║     ██║     ████╗ ████║
+   ██║     ██║   ██║   █████╗  ██║     ██║     ██╔████╔██║
+   ██║     ██║   ██║   ██╔══╝  ██║     ██║     ██║╚██╔╝██║
+   ███████╗██║   ██║   ███████╗███████╗███████╗██║ ╚═╝ ██║
+   ╚══════╝╚═╝   ╚═╝   ╚══════╝╚══════╝╚══════╝╚═╝     ╚═╝
+
+
+#------------------------------------------------------------#
+#                                                            #
+#            'This product would be better if...'             #
+#        https://github.com/BerriAI/litellm/issues/new        #
+#                                                            #
+#------------------------------------------------------------#
+
+ Thank you for using LiteLLM! - Krrish & Ishaan
+
+
+
+Give Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new
+
+
+
+Setting Cache on Proxy
+06:11:03 - LiteLLM Proxy:WARNING: login_throttle.py:115 - Running 2 workers but Redis is not configured. Failed Admin UI sign-in attempts are counted per worker, so the effective limits are 2 times the configured values. Configure Redis to share one count across workers.
+06:11:03 - LiteLLM Proxy:WARNING: login_throttle.py:126 - trusted_proxy_ranges is not set or not a valid list of ranges, so failed Admin UI sign-in attempts are limited per source address and username only. Set it to the address ranges of the proxies in front of LiteLLM, or to an empty list when clients connect directly, to also limit each source address across usernames.
+LiteLLM: Proxy initialized with Config, Set models:
+    faq-bot
+    embed-old
+    embed-new
+06:11:04 - LiteLLM Proxy:WARNING: proxy_server.py:2315 - gc.freeze pinned 1225802 startup objects
+INFO:     Application startup complete.
+06:11:04 - LiteLLM Proxy:WARNING: proxy_server.py:2315 - gc.freeze pinned 1225802 startup objects
+INFO:     Application startup complete.
+INFO:     127.0.0.1:48726 - "GET /health/liveliness HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48728 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48732 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48746 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48748 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48756 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48760 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37910 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37916 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37930 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37934 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37938 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37954 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37966 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37968 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37972 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37978 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37988 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37996 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37998 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38010 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38016 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38022 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38032 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38036 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38050 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38054 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38056 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38072 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38082 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38086 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Waiting for application shutdown.
+ERROR:    Traceback (most recent call last):
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/starlette/routing.py", line 661, in lifespan
+    async with self.lifespan_context(app) as maybe_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 265, in merged_lifespan
+    async with nested_context(app) as maybe_nested_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/litellm/proxy/proxy_server.py", line 1806, in proxy_startup_event
+    async with AsyncExitStack() as resources, _proxy_lifespan(app, resources) as state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/litellm/proxy/proxy_server.py", line 2361, in _proxy_lifespan
+    await proxy_shutdown_event(worker_heartbeat=worker_heartbeat)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/litellm/proxy/proxy_server.py", line 1593, in proxy_shutdown_event
+    await litellm.cache.disconnect()
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/litellm/caching/caching.py", line 1548, in disconnect
+    await self.cache.disconnect()
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/litellm/caching/base_cache.py", line 65, in disconnect
+    raise NotImplementedError
+NotImplementedError
+
+ERROR:    Application shutdown failed. Exiting.
+INFO:     Finished server process [35220]
+ERROR:    Traceback (most recent call last):
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/starlette/routing.py", line 661, in lifespan
+    async with self.lifespan_context(app) as maybe_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 264, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/fastapi/routing.py", line 265, in merged_lifespan
+    async with nested_context(app) as maybe_nested_state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/litellm/proxy/proxy_server.py", line 1806, in proxy_startup_event
+    async with AsyncExitStack() as resources, _proxy_lifespan(app, resources) as state:
+  File "/usr/lib/python3.12/contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/litellm/proxy/proxy_server.py", line 2361, in _proxy_lifespan
+    await proxy_shutdown_event(worker_heartbeat=worker_heartbeat)
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/litellm/proxy/proxy_server.py", line 1593, in proxy_shutdown_event
+    await litellm.cache.disconnect()
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/litellm/caching/caching.py", line 1548, in disconnect
+    await self.cache.disconnect()
+  File "/workspaces/semcacheskew/litellm_repro/venv-base/lib/python3.12/site-packages/litellm/caching/base_cache.py", line 65, in disconnect
+    raise NotImplementedError
+NotImplementedError
+
+ERROR:    Application shutdown failed. Exiting.
+INFO:     Finished server process [35221]
+INFO:     Received SIGTERM, exiting.
+INFO:     Waiting for child process [35220]
+INFO:     Waiting for child process [35221]
+INFO:     Stopping parent process [35128]
